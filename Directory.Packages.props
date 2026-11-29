@@ -24,7 +24,7 @@
          The research values 11.0.0 / 5.5.2 / 13.8.0 were published 2026-11-05..11 and are too new.
          Microsoft.Extensions.AI 10.11.0 (MIT, 2026-10-14); OllamaSharp 5.5.0 (MIT, 2026-09-30; needs MEAI >= 10.8.0);
          Anthropic 13.3.0 (official C# SDK, Apache-2.0, 2026-10-24; needs MEAI.Abstractions >= 10.5.1). -->
-    <PackageVersion Include="Microsoft.Extensions.AI" Version="10.11.0" />
+    <PackageVersion Include="Microsoft.Extensions.AI" Version="11.0.0" />
     <PackageVersion Include="OllamaSharp" Version="5.5.0" />
     <PackageVersion Include="Anthropic" Version="13.3.0" />
   </ItemGroup>
