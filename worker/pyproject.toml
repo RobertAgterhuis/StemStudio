@@ -7,7 +7,7 @@ requires-python = ">=3.12,<3.13"
 license = "MIT"
 # Versions are locked in uv.lock; ranges here state what is known to work together (ADR-003, research.md R-03).
 dependencies = [
-    "fastapi==0.162.0",            # newest before 2026-11-01; 0.162.1+ are < 2 weeks old
+    "fastapi==0.165.0",            # newest before 2026-11-01; 0.162.1+ are < 2 weeks old
     "uvicorn[standard]==0.23.2",   # spotdl 4.6 pins uvicorn <0.24
     "python-multipart>=0.0.33,<0.1",
     "pydantic>=2.14,<3",
@@ -23,7 +23,7 @@ dependencies = [
     "nvidia-ml-py==13.615.71",     # NVML free-memory reads for the GPU policy (ADR-012), BSD-3, pure Python
     "tinytag==2.3.2",              # embedded cover + tags of uploads (feature 005, ADR-014), MIT, no deps
     "pillow==13.0.0",              # artwork normalisation (005); was transitive, MIT-CMU
-    "httpx==0.28.1",               # online lookups (005); was a dev dependency, BSD-3-Clause
+    "httpx==0.29.0",               # online lookups (005); was a dev dependency, BSD-3-Clause
     "rapidfuzz==3.14.6",           # recording matcher (005); was transitive, MIT
     "lameenc==1.9.0",              # MP3 encoding of exports (feature 007, ADR-016); was transitive, LGPL-3.0-or-later
     # Feature 006 (ADR-015): lyrics alignment with stable-ts + Whisper large-v3-turbo; LRCLIB lyricsfile YAML.
@@ -32,20 +32,20 @@ dependencies = [
     "torchaudio==2.11.1",          # BSD-2-Clause; newest build, works next to torch 2.15 (006 Phase 0 P0-1)
     "tiktoken==0.14.0",            # MIT (whisper tokenizer)
     "more-itertools==11.2.1",      # MIT (whisper, music21)
-    "pyyaml==6.0.3",               # MIT; was a dev dependency; lyricsfile parsing (yaml.safe_load only)
+    "pyyaml==6.0.4",               # MIT; was a dev dependency; lyricsfile parsing (yaml.safe_load only)
     # Feature 008 (ADR-017): notation and engraving; basic-pitch and the piano CRNN are vendored subsets.
     "music21==10.5.2",             # BSD-3-Clause; matplotlib excluded by the override below (008 Phase 0)
-    "verovio==6.4.0",              # LGPL-3.0-only, unmodified wheel; 6.4.1 is < 2 weeks old, same Leipzig.css
+    "verovio==6.4.1",              # LGPL-3.0-only, unmodified wheel; 6.4.1 is < 2 weeks old, same Leipzig.css
     "cairosvg==2.9.1",             # LGPL-3.0-or-later, unmodified (SVG -> PDF)
     "pypdf==6.21.4",               # BSD-3-Clause; 7.x is < 2 weeks old
     "torchlibrosa==0.1.0",         # MIT (piano CRNN feature layers)
     "soxr==1.1.0",
     # Feature 014 (ADR-023): setlist PDFs; pure-Python wheel, deps pillow + charset-normalizer already locked.
-    "reportlab==5.1.0",            # BSD-3-Clause-style ReportLab licence; no extras (accel, pycairo, bidi, shaping)
+    "reportlab==5.1.2",            # BSD-3-Clause-style ReportLab licence; no extras (accel, pycairo, bidi, shaping)
     # Feature 020 (ADR-029 D7): lesson handouts as HTML + CSS paged media; needs system Pango >= 1.44.
     "weasyprint==70.0",            # BSD-3-Clause (2026-09-08); deps pydyf, tinyhtml5, pyphen (MPL-1.1 option), fonttools[woff]
     "jinja2==3.1.6",               # BSD-3-Clause; was transitive, now direct (handout templates, autoescape)
-    "fonttools==4.68.0",           # MIT; was transitive (weasyprint), now direct: glyphs.py reads the font cmaps
+    "fonttools==4.69.1",           # MIT; was transitive (weasyprint), now direct: glyphs.py reads the font cmaps
     "threadpoolctl==3.8.0",        # BSD-3-Clause; was transitive (scikit-learn), now direct: insights lane caps BLAS threads
 ]
 
